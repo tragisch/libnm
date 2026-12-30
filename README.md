@@ -1,4 +1,4 @@
-# NN Library
+# libnm Library
 
 A compact C neural-network library with explicit frontend, local C-engine and
 GraphIR components.
